@@ -1,20 +1,25 @@
-<div align="center">
-<img width="1200" height="475" alt="GHBanner" src="https://github.com/user-attachments/assets/0aa67016-6eaf-458a-adb2-6e31a0763ed6" />
-</div>
+# TripGenie AI 🌍
 
-# Run and deploy your AI Studio app
+TripGenie AI is an intelligent travel planning web application that generates
+realistic, intent-aware, and explainable itineraries.
 
-This contains everything you need to run your app locally.
+## Features
+- Secure Login & Signup
+- Intent-Aware Planning
+- Constraint-Based Itinerary
+- Time-of-Day Optimization
+- Reality Score
+- Explainable AI
+- Saved Trip History
 
-View your app in AI Studio: https://ai.studio/apps/drive/1ZDkaFdQgE8wuOkClZqOehu4vmR6PQSUA
+## Tech Stack
+- React
+- Firebase Authentication
+- Cloud Firestore
+- Google Maps & Places API
+- Google AI Studio
 
-## Run Locally
-
-**Prerequisites:**  Node.js
-
-
-1. Install dependencies:
-   `npm install`
-2. Set the `GEMINI_API_KEY` in [.env.local](.env.local) to your Gemini API key
-3. Run the app:
-   `npm run dev`
+## How to Run
+```bash
+npm install
+npm run dev
