@@ -23,6 +23,5 @@ realistic, intent-aware, and explainable itineraries.
 ```bash
 npm install
 npm run dev
+🔗 **Live MVP:** [https://tripgenie-ai.vercel.app/](https://tripgenie-ai.vercel.app/)
 
- ##Mvp Link:
- https://tripgenie-ai.vercel.app/
