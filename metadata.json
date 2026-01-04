@@ -1,0 +1,5 @@
+{
+  "name": "TripGenie AI",
+  "description": "An intelligent, constraint-aware travel itinerary planner featuring reality scoring and explainable logic.",
+  "requestFramePermissions": []
+}
